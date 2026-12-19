@@ -1,6 +1,6 @@
 # AyoubDakhli
 # 🧑‍💻 About Me:
-Hi, I'm Ayoub Dakhli, a Fintech Engineering student at ESPRIT focused on building reliable, secure, and scalable digital platforms.  
+Hi, I'm Ayoub Dakhli, a Fintech Engineering student focused on building reliable, secure, and scalable digital platforms.  
 Currently working on: Designing resilient web architectures, automating deployments, and hardening platforms against modern security threats  
 Technologies & tools: DevOps & CI/CD pipelines, containerization, cloud infrastructure, web security tooling, and modern full-stack frameworks  
 My purpose: Bridging financial technology and solid engineering to deliver fast, trustworthy platforms that scale safely  
